@@ -1,0 +1,8 @@
+Austria:Viena
+Francia:Paris
+Japon:Tokio
+Alemania:Berlin
+Portugal:Lisboa
+Italia:Roma
+
+
